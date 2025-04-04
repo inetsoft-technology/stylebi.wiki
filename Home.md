@@ -1,1 +1,1 @@
-Welcome to the stylebi wiki!
+Welcome to the StyleBI wiki!
