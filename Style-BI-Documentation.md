@@ -1,0 +1,1 @@
+You can find the Style BI Documentation [here](https://inetsoft-technology.github.io/stylebi-docs/InetSoftUserDocumentation/1.0.0/index.html).
